@@ -10,6 +10,7 @@
         "clock"
     ],
     "modules-right": [
+        "tray",
         "pulseaudio",
         "network",
         "cpu",
@@ -24,7 +25,7 @@
         "format": "{name}"
     },
     "clock": {
-        "timezone": "Asia/Omsk",
+        "timezone": "Europe/Moscow",
         "format": "󰥔 {:L%R}",
         "format-alt": "󰃭 {:%d-%m-%Y}",
         "tooltip": false

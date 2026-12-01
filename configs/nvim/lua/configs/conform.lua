@@ -2,21 +2,11 @@ local options = {
   formatters_by_ft = {
     lua = { "stylua" },
 
-    sh = { "shfmt" },
-    bash = { "shfmt" },
-
     c = { "clang_format" },
     cpp = { "clang_format" },
     rust = { "rustfmt" },
 
     python = { "isort", "ruff_format" },
-
-    html = { "prettier" },
-    css = { "prettier" },
-    javascript = { "prettier" },
-    typescript = { "prettier" },
-
-    yaml = { "yamlfmt" },
   },
 
   format_on_save = {
@@ -25,4 +15,4 @@ local options = {
   },
 }
 
-require("conform").setup(options)
+return options

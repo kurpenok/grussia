@@ -1,8 +1,12 @@
 ---@type ChadrcConfig
 local M = {}
 
+M.base46 = {
+  theme = "gruvbox",
+}
+
 M.ui = {
-	theme = "gruvbox",
+  theme = "gruvbox",
 
   statusline = {
     theme = "vscode_colored",

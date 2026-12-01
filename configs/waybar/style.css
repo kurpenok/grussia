@@ -51,6 +51,7 @@ window#waybar {
 }
 
 #clock,
+#tray,
 #pulseaudio,
 #network,
 #cpu,
